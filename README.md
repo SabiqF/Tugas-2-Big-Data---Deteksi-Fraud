@@ -1,12 +1,10 @@
 # Deteksi fraud transaksi perbankan dengan Decision Tree
 
-**Tugas 2 Big Data · S1 Teknik Informatika · Universitas Pelita Bangsa**
+**Tugas 2 Big Data**
 
 Proyek ini menggabungkan analisis graf rekening–merchant dan klasifikasi transaksi untuk menjawab satu pertanyaan utama. Berapa banyak transaksi fraud yang dapat dikenali model ketika diuji pada transaksi yang lebih baru?
 
 **Model mendeteksi 120 dari 546 transaksi fraud** pada data uji. Dari 218 peringatan yang dihasilkan, 98 merupakan alarm palsu. Sebanyak 426 kasus fraud terlewat.
-
-[Notebook Python](./Tugas_2_Decision_Tree_Drive.ipynb) · [Laporan Word](./Laporan_Tugas_2_Big_Data.docx) · [Dataset di Google Drive](https://drive.google.com/file/d/1HW4U_aUNl_x5q8DvV8okfNbSw8P5ogNF/view)
 
 ## Menjalankan analisis di Google Colab
 
