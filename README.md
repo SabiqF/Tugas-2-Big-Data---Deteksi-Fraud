@@ -8,7 +8,7 @@ Proyek ini menggabungkan analisis graf rekening–merchant dan klasifikasi trans
 
 ## Menjalankan analisis di Google Colab
 
-1. Unduh [Tugas_2_Decision_Tree_Drive.ipynb](./Tugas_2_Decision_Tree_Drive.ipynb) dari repositori ini.
+1. Unduh [Tugas_2_Decision_Tree_Drive.ipynb] dari repositori ini.
 2. Buka [Google Colab](https://colab.research.google.com/), lalu pilih **File → Upload notebook**.
 3. Pilih file notebook dan jalankan **Runtime → Run all**.
 4. Periksa keluaran sel pertama. Dataset asli berisi 5.389 transaksi. Sel berikutnya menampilkan graf, peringkat merchant, pohon keputusan, dan hasil evaluasi.
